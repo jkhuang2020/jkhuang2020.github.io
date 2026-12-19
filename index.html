@@ -1,0 +1,113 @@
+---
+layout: none
+title: 首页
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title | escape }} · {{ site.github_username }}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <style>
+    * {box-sizing:border-box}
+    body {margin:0; color:#17383c; background:#faf9f4; font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}
+    a {color:inherit; text-decoration:none}
+    a:hover, a:focus-visible, .entry:hover h3 {color:#ad4828}
+    header, footer, .section, .entry {display:flex; align-items:center}
+    header, footer, .section {justify-content:space-between}
+    header, main, footer {width:min(90%,1024px); margin:auto}
+    header {height:90px; font-size:14px}
+    .brand {display:flex; align-items:center; gap:10px; font-size:17px; font-weight:650}
+    nav {display:flex; gap:28px}
+    .cover {position:relative; overflow:hidden; background:#e3eee7; border-radius:5px; isolation:isolate}
+    .art {position:absolute; inset:0; width:100%; height:100%; z-index:-1}
+    .intro {padding:76px 7% 130px}
+    .eyebrow {letter-spacing:.22em; font:600 11px/1.2 ui-monospace,monospace}
+    h1,h2,h3 {font-family:"Songti SC","Noto Serif SC",SimSun,serif; margin:0}
+    h1 {font-size:clamp(40px,6vw,66px); line-height:1.3; letter-spacing:.08em; margin:14px 0 8px}
+    p {margin:0}
+    .intro p {font-size:15px; letter-spacing:.06em}
+    .section {margin-top:44px; padding-bottom:13px; border-bottom:1px solid #aabbb5}
+    h2 {font-size:22px; letter-spacing:.1em}
+    .meta, time, footer {font-size:13px; color:#576c6a}
+    .entry {gap:5%; padding:28px 0; border-bottom:1px solid #d4dcd4}
+    time {font-variant-numeric:tabular-nums; white-space:nowrap}
+    h3 {font-size:23px; line-height:1.55}
+    .entry p {margin-top:5px; color:#516663; font-size:15px}
+    .arrow {margin-left:auto; font-size:25px}
+    footer {padding:35px 0 45px}
+    @media(max-width:660px) {
+      header {height:70px} nav {gap:16px} .brand {font-size:15px; gap:6px}
+      .intro {padding:40px 7% 165px} .intro p {font-size:14px}
+      .art {top:auto; height:70%}
+      .entry {display:grid; grid-template-columns:1fr auto; gap:6px 12px; padding:20px 0}
+      time {grid-column:1 / -1} h3 {font-size:20px} .section {margin-top:30px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#174447"/>
+        <circle cx="21" cy="10" r="3.3" fill="#ffac75"/>
+        <path d="M4 23 13 10 21 23 M17 22 22 16 28 23" fill="none" stroke="#faf9f4" stroke-width="1.7"/>
+      </svg>
+      {{ site.github_username }}
+    </a>
+    <nav aria-label="主要导航"><a href="#posts">文章</a><a href="https://github.com/{{ site.github_username }}">GitHub ↗</a></nav>
+  </header>
+  <main>
+    <div class="cover">
+      <svg class="art" viewBox="0 0 1024 380" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1">
+            <stop stop-color="#e3eee7"/><stop offset=".68" stop-color="#fff2d7"/><stop offset="1" stop-color="#efcfaa"/>
+          </linearGradient>
+          <linearGradient id="ridge" x2=".1" y2="1">
+            <stop stop-color="#396668"/><stop offset="1" stop-color="#92b2a4"/>
+          </linearGradient>
+          <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/></filter>
+        </defs>
+        <path fill="url(#sky)" d="M0 0H1024V380H0Z"/>
+        <svg x="67%" y="17%" width="19%" height="27%" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="49" fill="#e77c4e"/>
+        </svg>
+        <path fill="#fff7e3" opacity=".75" d="M604 145 746 138 822 140 869 145ZM738 158 916 150 966 158Z"/>
+        <path fill="#b6cbc1" d="M235 303 440 242 502 238 554 214 582 215 620 191 650 200 668 195 710 212 793 172 810 181 840 161 857 162 898 129 972 184 1024 161V380H0Z"/>
+        <path fill="#85a8a1" d="M90 344 332 297 434 271 477 278 563 239 580 243 620 226 681 238 735 206 760 209 780 193 843 204 898 175 929 174 988 125 1024 114V380H0Z"/>
+        <path fill="url(#ridge)" d="M0 244 55 252 87 268 124 267 185 292 217 291 341 326 465 301 530 304 667 270 731 244 751 248 838 209 877 212 903 193 941 195 1024 143V380H0Z"/>
+        <path fill="#dce1c9" d="m0 319 208-3 191 22 363-50-83 24 38 5-183 30 64 33H0Z"/>
+        <path fill="#386466" d="M1024 212 962 224 924 249 848 256 787 290 731 295 693 314 530 348 360 380H1024Z"/>
+        <path fill="#1a4145" d="m0 281 61 9 44 19 98 14 34 12 78 12 136 33H0ZM1024 262l-65 24-56 9-47 23-81 11-68 26-124 25h441Z"/>
+        <g stroke="#23494a" stroke-width="2" fill="none" stroke-linecap="round">
+          <path d="M566 132q9-1 15 6 3-8 12-11M603 110q8 0 12 5 3-6 10-8M631 130q5 0 9 4 3-5 8-6"/>
+        </g>
+        <path filter="url(#paper)" opacity=".13" d="M0 0H1024V380H0Z"/>
+      </svg>
+      <div class="intro">
+        <div class="eyebrow">FIELD NOTES</div>
+        <h1>{{ site.title | escape }}</h1>
+        <p>记录技术笔记与生活随想。</p>
+      </div>
+    </div>
+    {% assign pages = site.pages | where: "layout", "post" %}
+    {% assign articles = site.posts | concat: pages %}
+    <section id="posts">
+      <div class="section"><h2>最新文章</h2><span class="meta">共 {{ articles.size }} 篇</span></div>
+      {% for article in articles %}
+      <a class="entry" href="{{ article.url | relative_url }}">
+        <time datetime="{{ article.date | date: '%Y-%m-%d' }}">{{ article.date | date: "%Y.%m.%d" }}</time>
+        <div>
+          <h3>{{ article.title | escape }}</h3>
+          <p>{{ article.summary | default: article.excerpt | strip_html | strip | truncate: 65 | escape }}</p>
+        </div>
+        <span aria-hidden="true" class="arrow">→</span>
+      </a>
+      {% endfor %}
+    </section>
+  </main>
+  <footer><span>© {{ site.time | date: '%Y' }} {{ site.github_username }}</span><a href="./feed.xml">RSS ↗</a></footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+title: 山间手记
+description: jkhuang2020 的个人博客，记录技术笔记与生活随想。
+lang: zh-CN
+timezone: Asia/Shanghai
+url: https://jkhuang2020.github.io
+theme: minima
+github_username: jkhuang2020
+header_pages:
+  - index.html
+minima:
+  date_format: "%Y 年 %m 月 %d 日"
+plugins:
+  - jekyll-feed
